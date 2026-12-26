@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-TSAD-PRISM or its 250-dataset UCR Anomaly Archive results, please cite this work."
+title: "BW-TSAD-PRISM: Native C++20 Multi-Scale Matrix Profile AB-Join, Bidirectional Autoregressive, and Spectral-Envelope Consensus for Unsupervised Time-Series Anomaly Detection"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+url: "https://bespokeworks.ai"
+license: "CC-BY-4.0"
+date-released: "2026-12-26"
